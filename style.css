@@ -1,0 +1,44 @@
+body {
+    background-color: rgb(234, 229, 230);
+    font-family: Arial;
+}
+
+.form-box {
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: rgb(51, 139, 239);
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: rgb(83, 83, 93);
+    color: rgb(242, 238, 238);
+    
+    border: none;
+}
+
+p {
+    font-size: 18px;
+}
+
+#age {
+    color: red;
+}
